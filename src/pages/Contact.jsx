@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { useApp } from '../context/AppContext'
 import { Mail, Clock, Send, CheckCircle2 } from 'lucide-react'

@@ -1,4 +1,4 @@
-import React, { createContext, useState, useContext, useEffect } from 'react'
+import { createContext, useState, useContext, useEffect } from 'react'
 
 // Create AppContext
 const AppContext = createContext(null)
@@ -63,7 +63,7 @@ export function AppProvider({ children }) {
 
   // Add inquiry / consultation request
   const addInquiry = (inquiryData) => {
-    const { name, email, company, service, message } = inquiryData
+    const { name, email, message } = inquiryData
     
     if (!name || !email || !message) {
       triggerToast('Please fill in all required fields.', 'error')
@@ -112,6 +112,7 @@ export function AppProvider({ children }) {
 }
 
 // Custom hook to consume AppContext
+// eslint-disable-next-line react-refresh/only-export-components
 export function useApp() {
   const context = useContext(AppContext)
   if (!context) {

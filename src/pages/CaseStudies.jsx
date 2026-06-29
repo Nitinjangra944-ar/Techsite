@@ -1,7 +1,6 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
-import { useApp } from '../context/AppContext'
 import { Check, ArrowRight } from 'lucide-react'
 
 // Motion reveal variants
@@ -20,7 +19,6 @@ const staggerContainer = {
 }
 
 export default function CaseStudies() {
-  const { openBookingModal } = useApp()
   const [activeFilter, setActiveFilter] = useState('All')
 
   const filters = [

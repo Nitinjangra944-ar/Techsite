@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { CheckCircle2, AlertCircle, AlertTriangle, X } from 'lucide-react'
 import { useApp } from '../context/AppContext'

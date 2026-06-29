@@ -1,7 +1,5 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { useApp } from '../context/AppContext'
 import {
   Syringe,
   TrendingUp,
@@ -42,7 +40,6 @@ const cardHover = {
 }
 
 export default function Home() {
-  const { openBookingModal } = useApp()
 
   // Sector Solutions data
   const sectors = [

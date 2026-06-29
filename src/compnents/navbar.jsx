@@ -1,13 +1,12 @@
-import React, { useState } from 'react'
-import { NavLink, Link, useNavigate } from 'react-router-dom'
+import { useState } from 'react'
+import { NavLink, Link } from 'react-router-dom'
 import { Menu, X, Sun, Moon, ArrowRight } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { motion, AnimatePresence } from 'framer-motion'
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
-  const { openBookingModal, theme, toggleTheme } = useApp()
-  const navigate = useNavigate()
+  const { theme, toggleTheme } = useApp()
 
   const navLinks = [
     { name: 'Home', path: '/' },

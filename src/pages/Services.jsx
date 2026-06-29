@@ -1,7 +1,5 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { useApp } from '../context/AppContext'
 import {
   MessageSquare,
   PhoneCall,
@@ -14,8 +12,7 @@ import {
   Cpu,
   Globe,
   Code,
-  BarChart3,
-  ArrowRight
+  BarChart3
 } from 'lucide-react'
 
 // Motion reveal variants
@@ -34,7 +31,6 @@ const staggerContainer = {
 }
 
 export default function Services() {
-  const { openBookingModal } = useApp()
 
   const serviceGroups = [
     {
@@ -155,7 +151,7 @@ export default function Services() {
 
         {/* CORE SERVICE GROUPS */}
         <div className="flex flex-col gap-20">
-          {serviceGroups.map((group, gIdx) => (
+          {serviceGroups.map((group) => (
             <div key={group.title} className="flex flex-col">
 
               {/* Group Title Section */}
@@ -173,7 +169,7 @@ export default function Services() {
                 viewport={{ once: true, margin: '-50px' }}
                 className="grid grid-cols-1 md:grid-cols-2 gap-6"
               >
-                {group.cards.map((card, cIdx) => (
+                {group.cards.map((card) => (
                   <motion.div
                     key={card.title}
                     variants={fadeInUp}
@@ -235,7 +231,7 @@ export default function Services() {
             viewport={{ once: true, margin: '-50px' }}
             className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
           >
-            {industryExpertise.map((ind, idx) => (
+            {industryExpertise.map((ind) => (
               <motion.div
                 key={ind.title}
                 variants={fadeInUp}

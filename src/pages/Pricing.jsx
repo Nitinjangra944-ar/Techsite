@@ -1,6 +1,6 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion } from 'framer-motion'
 import { Check } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 
@@ -144,7 +144,7 @@ export default function Pricing() {
           viewport={{ once: true, margin: '-50px' }}
           className="grid grid-cols-1 md:grid-cols-3 gap-8 items-start mb-24"
         >
-          {tiers.map((tier, idx) => {
+          {tiers.map((tier) => {
             const currentPrice = tier.prices[billingCycle]
 
             return (

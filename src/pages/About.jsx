@@ -1,8 +1,6 @@
-import React from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Cpu, Shuffle, Zap, Target } from 'lucide-react'
-import { useApp } from '../context/AppContext'
 
 // Motion reveal variants
 const fadeInUp = {
@@ -20,7 +18,6 @@ const staggerContainer = {
 }
 
 export default function About() {
-  const { openBookingModal } = useApp()
 
   const approachCards = [
     {
