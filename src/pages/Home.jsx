@@ -266,9 +266,8 @@ export default function Home() {
           {sectors.map((sector, idx) => (
             <motion.div
               key={idx}
-              variants={fadeInUp}
+              variants={{ ...fadeInUp, ...cardHover }}
               whileHover="hover"
-              Variants={cardHover}
               className="flex flex-col gap-4 rounded-2xl border border-gray-200/50 bg-[#EFEFEF]/30 p-6 shadow-sm backdrop-blur-sm transition-all duration-300 hover:border-gray-300 hover:bg-white dark:border-gray-800/50 dark:bg-[#18181B]/30 dark:hover:bg-[#1C1C1E] dark:hover:border-gray-700 cursor-default group"
             >
               <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-white border border-gray-200/50 shadow-sm transition-transform duration-300 group-hover:scale-105 dark:bg-[#1C1C1E] dark:border-gray-800/50">
